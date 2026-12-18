@@ -1,0 +1,29 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local environments
+.venv/
+venv/
+env/
+
+# Local game data
+save.json
+
+# Generated PyInstaller output
+build/
+dist/
+*.spec
+
+# Generated runtime files
+assets/sfx/*.wav
+tools/shots/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
